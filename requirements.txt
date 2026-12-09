@@ -4,3 +4,4 @@ pytesseract
 pillow 
 rapidfuzz 
 python-dateutil
+weaviate-client

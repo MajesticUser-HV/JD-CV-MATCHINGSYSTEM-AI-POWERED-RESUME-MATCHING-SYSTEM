@@ -1,0 +1,30 @@
+{
+  "name": "Saroj Kumar Sahoo",
+  "email": "sarojsahoo388@gmail.com",
+  "phone": "9556078016",
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "jQuery",
+    "Ajax",
+    "Bootstrap",
+    "React.js",
+    "Node.js",
+    "MongoDB",
+    "Git",
+    "Leadership",
+    "Hard Work",
+    "Teamwork",
+    "Flexibility"
+  ],
+  "education": [
+    "Bachelor Degree of Civil Engineering, MEMS COLLEGE. BALASORE, 2016-01 - 2019-12",
+    "Trained in Frontend Development using HTML, CSS, JavaScript",
+    "Trained in Backend Development using Node.js with Express and MongoDB"
+  ],
+  "experiences": [],
+  "projects": [
+    "Created e-commerce shopping website backend with multiple APIs for user product, cart and order. Used JWT authentication & authorization for protected APIs, used bcrypt for encrypting password. Tools VS Code, Postman, MongoDB Compass"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "name": "Aryan Kumar",
+  "email": "apkumar1705@gmail.com",
+  "phone": "+91 70044-00716",
+  "skills": [
+    "Bootstrap",
+    "CSS",
+    "Data Structures and Algorithms",
+    "DBMS",
+    "Git",
+    "GitHub",
+    "HTML",
+    "Java",
+    "JavaScript",
+    "MongoDB",
+    "Networking",
+    "Node.js",
+    "Object-Oriented Programming",
+    "Operating Systems",
+    "PHP",
+    "Problem Solving",
+    "React",
+    "SQL",
+    "Tailwind CSS"
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "Vellore Institute of Technology",
+      "location": "Chennai, Tamil Nadu",
+      "start_date": "2021-01",
+      "end_date": "2023-12",
+      "gpa": "8.06"
+    },
+    {
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "institution": "Birla Institute Of Technology",
+      "location": "Mesra, Ranchi",
+      "start_date": "2017-01",
+      "end_date": "2020-12",
+      "gpa": "7.98"
+    },
+    {
+      "degree": "Higher Secondary Education (10+2)",
+      "institution": "Sri Ramakrishna Sarada Ashram, V.C.S",
+      "location": "Hazaribagh",
+      "year": "2016-12",
+      "percentage": "78.2"
+    },
+    {
+      "degree": "Secondary Education (10th Grade)",
+      "institution": "Sri Ramakrishna Sarada Ashram, V.C.S",
+      "location": "Hazaribagh",
+      "year": "2014-12",
+      "gpa": "7.8"
+    }
+  ],
+  "experiences": [
+    {
+      "company": "TwiLearn Edutech",
+      "title": "Frontend Developer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "description": "Developed a secure, interactive web application with a modern front-end framework and an intuitive user interface."
+    },
+    {
+      "company": "Giganox Software LLP.",
+      "title": "UI Development Intern",
+      "start_date": "2023-04",
+      "end_date": "2023-06",
+      "description": "Played a pivotal role in the Restaurant ERP project, excelling in UI development, demonstrating self-motivation, skill acquisition, and consistently exceeding project timelines during the internship."
+    }
+  ],
+  "projects": [
+    "Trustco. Company Website, using HTML and Tailwind CSS",
+    "Portfolio Website using HTML, CSS & JavaScript",
+    "Modern Agriculture Prediction, using Machine Learning Algorithms"
+  ],
+  "experience_years": 2.5
+}

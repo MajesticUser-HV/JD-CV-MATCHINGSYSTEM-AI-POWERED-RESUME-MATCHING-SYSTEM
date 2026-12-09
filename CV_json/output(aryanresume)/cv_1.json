@@ -1,0 +1,51 @@
+{
+  "name": "Aryan Kumar",
+  "email": "apkumar1705@gmail.com",
+  "phone": "+91 70044-00716",
+  "skills": [
+    "Bootstrap",
+    "Database Management Systems",
+    "Data Structures & Algorithms",
+    "Git & GitHub",
+    "HTML & CSS",
+    "Java",
+    "JavaScript",
+    "MongoDB",
+    "Networking Fundamentals",
+    "Node.js",
+    "Object-Oriented Programming (OOP)",
+    "Operating Systems",
+    "PHP",
+    "Problem Solving",
+    "React.js",
+    "SQL",
+    "Tailwind"
+  ],
+  "education": [
+    "Bachelor of Computer Applications (BCA), Birla Institute of Technology, Mesra, Ranchi, 2017-01 - 2020-12, CGPA - 7.98",
+    "Higher Secondary Certificate (10+2), CBSE, Sri Ramakrishna Sarada Ashram, V.C.S, Hazaribagh, 2016-12, Percentage - 78.2",
+    "Master of Computer Applications (MCA), Vellore Institute of Technology, Chennai, Tamil Nadu, 2021-01 - 2023-12, CGPA - 8.06",
+    "Secondary School Certificate (10th), CBSE, Sri Ramakrishna Sarada Ashram, V.C.S, Hazaribagh, 2014-12, CGPA - 7.8"
+  ],
+  "experiences": [
+    {
+      "company": "TwiLearn Edutech",
+      "title": "Front-End Developer",
+      "start_date": "2023-08",
+      "end_date": "Present",
+      "description": "Developed a secure, interactive web application with a modern front-end framework and an intuitive user interface."
+    },
+    {
+      "company": "Giganox Software LLP.",
+      "title": "UI Developer Intern",
+      "start_date": "2023-04",
+      "end_date": "2023-06",
+      "description": "Played a pivotal role in the Restaurant ERP project, excelling in UI development, demonstrating self-motivation, skill acquisition, and consistently exceeding project timelines during the internship."
+    }
+  ],
+  "projects": [
+    "Modern Agriculture Prediction, using Machine Learning Algorithms (2022-09 - 2023-04) - Developing an accurate machine learning model to predict crop yield, soil condition, and plant disease classification for timely farmer suggestions.",
+    "Portfolio Website using HTML, CSS & JavaScript (2023-06 - Present) - My portfolio is a testament to my web development expertise, comprising projects built with HTML, CSS, and JavaScript.",
+    "Trustco. Company Website, using HTML and Tailwind CSS (2023-08) - This website is completely learning based on HTML and Tailwind CSS."
+  ]
+}

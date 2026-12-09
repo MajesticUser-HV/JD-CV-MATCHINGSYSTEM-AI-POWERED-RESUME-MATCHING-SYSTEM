@@ -1,0 +1,6 @@
+google-generativeai 
+pdfplumber 
+pytesseract 
+pillow 
+rapidfuzz 
+python-dateutil
